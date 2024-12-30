@@ -1,6 +1,3 @@
-# Exports
-A complete list of available export(s)
-
 ## Shared
 Export(s) available on for use on the client & server
 
