@@ -7,13 +7,13 @@ Retrieves player data. Optionally, you can pass a string to get a specific piece
 ### Syntax
 **Client:**
 ```lua
-exports.lation_mining:GetPlayerData([key])
+exports.lation_mining:GetPlayerData(key)
 ```
 * `key` (optional, string): The specific player data field you want to retrieve (e.g., `"level"`, `"exp"`, `"mined"`). If omitted, returns a table with all player data.
 
 **Server:**
 ```lua
-exports.lation_mining:GetPlayerData(source, [key])
+exports.lation_mining:GetPlayerData(source, key)
 ```
 * `source` (required, number): The player's source
 * `key` (optional, string): The specific player data field you want to retrieve (e.g., `"level"`, `"exp"`, `"mined"`). If omitted, returns a table with all player data.
